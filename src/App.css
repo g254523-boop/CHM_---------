@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f6fb;
+  font-family: "Malgun Gothic", Arial, sans-serif;
+  color: #1f2937;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.topbar {
+  height: 92px;
+  background: linear-gradient(135deg, #1e40af, #2563eb);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 40px;
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.25);
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.topbar p {
+  margin: 6px 0 0;
+  opacity: 0.9;
+}
+
+.date {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.container {
+  padding: 28px 40px;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e5e7eb;
+}
+
+.summary-card.blue {
+  background: #1e40af;
+  color: white;
+}
+
+.summary-card p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: inherit;
+  opacity: 0.85;
+}
+
+.summary-card h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.summary-card span {
+  display: inline-block;
+  margin-top: 12px;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.upload-panel,
+.status-panel {
+  background: white;
+  border-radius: 18px;
+  padding: 26px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e5e7eb;
+}
+
+.upload-panel h2,
+.status-panel h2 {
+  margin-top: 0;
+}
+
+.upload-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.upload-card {
+  border: 1px solid #dbe3ef;
+  border-radius: 16px;
+  padding: 18px;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 150px;
+}
+
+.upload-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.upload-card p {
+  margin: 0;
+  color: #64748b;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 11px 16px;
+  background: #1e40af;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.download-btn {
+  background: #0f172a;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  overflow: hidden;
+}
+
+th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  padding: 14px;
+  border-bottom: 1px solid #dbeafe;
+  text-align: center;
+}
+
+td {
+  padding: 13px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+td:first-child {
+  font-weight: 700;
+  text-align: left;
+}
+
+tr:hover {
+  background: #f8fafc;
+}.modal-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal {
+  width: 420px;
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+}
+
+.modal h2 {
+  margin-top: 0;
+}
+
+.modal label {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.modal select,
+.modal input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.file-name {
+  margin-top: 12px;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.cancel-btn {
+  background: #64748b;
+}.done {
+  color: #15803d;
+  font-weight: 800;
+  background: #f0fdf4;
+}
+
+.not-done {
+  color: #dc2626;
+  font-weight: 800;
+  background: #fef2f2;
+}table {
+  th:first-child,
+td:first-child {
+  width: 120px;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+  width: 220px;
+}
+  width: 100%;
+}
+
+td {
+  word-break: break-all;
+}
+
+.uploaded-file-name {
+  display: block;
+  max-width: 180px;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+  word-break: break-all;
+  white-space: normal;
+}
